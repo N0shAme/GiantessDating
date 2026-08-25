@@ -46,7 +46,14 @@ export default function Navbar() {
 
       {/* Desktop links */}
       <div className="gd-nav-links" style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
-        {navLinks.map(l => (
+        {navLinks.map(l => l.to.includes('#') ? (
+          <a key={l.label} href={l.to}
+            style={{ color: '#7a4060', textDecoration: 'none', fontSize: '0.875rem', fontWeight: '600' }}
+            onMouseEnter={e => e.currentTarget.style.color = '#ec4899'}
+            onMouseLeave={e => e.currentTarget.style.color = '#7a4060'}>
+            {l.label}
+          </a>
+        ) : (
           <Link key={l.label} to={l.to}
             style={{ color: '#7a4060', textDecoration: 'none', fontSize: '0.875rem', fontWeight: '600' }}
             onMouseEnter={e => e.currentTarget.style.color = '#ec4899'}
@@ -92,7 +99,13 @@ export default function Navbar() {
       {/* Mobile menu */}
       {menuOpen && (
         <div className="gd-mobile-menu" style={{ position: 'absolute', top: '100%', left: 0, right: 0, background: '#ffffff', borderBottom: '1px solid #e8b0cc', padding: '0.5rem 1.5rem 1rem', boxShadow: '0 8px 24px rgba(0,0,0,0.08)' }}>
-          {navLinks.map(l => (
+          {navLinks.map(l => l.to.includes('#') ? (
+            <a key={l.label} href={l.to}
+              style={{ display: 'block', color: '#1a0d16', textDecoration: 'none', padding: '0.875rem 0', borderBottom: '1px solid #fce8f1', fontWeight: '600', fontSize: '0.95rem' }}
+              onClick={() => setMenuOpen(false)}>
+              {l.label}
+            </a>
+          ) : (
             <Link key={l.label} to={l.to}
               style={{ display: 'block', color: '#1a0d16', textDecoration: 'none', padding: '0.875rem 0', borderBottom: '1px solid #fce8f1', fontWeight: '600', fontSize: '0.95rem' }}
               onClick={() => setMenuOpen(false)}>
