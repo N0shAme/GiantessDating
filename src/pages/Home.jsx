@@ -1,4 +1,5 @@
-import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 
@@ -56,6 +57,14 @@ const faqs = [
 ]
 
 export default function Home() {
+  const { hash } = useLocation()
+
+  useEffect(() => {
+    if (!hash) return
+    const el = document.querySelector(hash)
+    if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth' }), 100)
+  }, [hash])
+
   return (
     <div style={{ background: '#fdf4f8', minHeight: '100vh' }}>
       <Navbar />
