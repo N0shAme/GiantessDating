@@ -26,7 +26,7 @@ export default function Navbar() {
     : [
         { to: '/#features', label: 'Features' },
         { to: '/safety', label: 'Safety' },
-        { to: '/#features', label: 'Community' },
+        { to: '/#community', label: 'Community' },
       ]
 
   return (
