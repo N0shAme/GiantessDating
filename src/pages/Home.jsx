@@ -84,8 +84,8 @@ export default function Home() {
           🔞 Adults Only · Kink-Positive · Consensual
         </span>
         <h1 style={{ fontSize: 'clamp(2.8rem, 6vw, 5rem)', fontWeight: '900', lineHeight: '1.05', marginBottom: '1.5rem', color: '#1a0d16', maxWidth: '700px' }}>
-          Where{' '}
-          <span style={{ background: 'linear-gradient(135deg, #9d174d, #ec4899)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Size Fantasy</span>
+          Giantess Dating Site —{' '}
+          <span style={{ background: 'linear-gradient(135deg, #9d174d, #ec4899)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Where Size Fantasy</span>
           {' '}Meets Desire
         </h1>
         <p style={{ fontSize: '1.1rem', color: '#6b2d4a', lineHeight: '1.8', marginBottom: '2.5rem', fontWeight: '500', maxWidth: '520px' }}>
