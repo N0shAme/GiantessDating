@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #ec4899;
+    --color-primary-dark: #be185d;
+    --color-bg: #fdf4f8;
+    --color-surface: #ffffff;
+    --color-surface2: #fce8f1;
+    --color-border: #e8b0cc;
+    --color-text: #1a0d16;
+    --color-muted: #7a4060;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 3px;
+  }
+}
+
+/* ── Responsive / Mobile ── */
+
+@media (max-width: 768px) {
+  /* Navbar: hide desktop links, show hamburger */
+  .gd-nav-links { display: none !important; }
+  .gd-nav-actions { display: none !important; }
+  .gd-hamburger { display: flex !important; }
+
+  /* Hero */
+  .gd-hero-title { font-size: 2.2rem !important; }
+  .gd-hero-subtitle { font-size: 0.95rem !important; }
+  .gd-hero-buttons { flex-direction: column !important; align-items: center !important; }
+
+  /* Profile page: single column */
+  .gd-profile-grid { grid-template-columns: 1fr !important; }
+
+  /* Browse: single column */
+  .gd-browse-grid { grid-template-columns: 1fr !important; }
+
+  /* Dashboard: single column */
+  .gd-dash-grid { grid-template-columns: 1fr !important; }
+
+  /* Community: hide sidebar, show mobile room bar */
+  .gd-community-sidebar { display: none !important; }
+  .gd-community-mobile-rooms { display: flex !important; }
+
+  /* General padding adjustments */
+  .gd-page { padding-left: 1rem !important; padding-right: 1rem !important; }
+
+  /* Section font scaling */
+  h1 { font-size: clamp(1.5rem, 6vw, 2.5rem) !important; }
+}
+
+@media (max-width: 480px) {
+  .gd-hero-title { font-size: 1.75rem !important; }
+  .gd-navbar { padding: 0.875rem 1rem !important; }
+}
